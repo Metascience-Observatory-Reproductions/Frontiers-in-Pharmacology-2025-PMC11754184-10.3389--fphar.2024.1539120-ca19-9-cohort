@@ -11,6 +11,10 @@
 
 Xiaoyan Wang, Pengcheng Yu, Wei Jia, Bingbing Wan, Zhougui Ling, Yangyang Tang. "Integrating traditional machine learning with qPCR validation to identify solid drug targets in pancreatic cancer: a 5-gene signature study". *Frontiers in Pharmacology* 15, article 1539120 (published 2025). DOI: [10.3389/fphar.2024.1539120](https://doi.org/10.3389/fphar.2024.1539120). Europe PMC: [PMC11754184](https://europepmc.org/article/PMC/PMC11754184).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The values are in the supplementary spreadsheet `Table1.xlsx`, sheet "Supplementary Table1", cells A3:E57 (transcribed in `supplementary_table_s1.csv`). Its caption is "Supplementary Table 1. Clinical characteristics of pancreatic cancer patients and healthy controls in the validation cohort". Columns: ID (pt1-pt55), Age, Sex, Grade (patients only) and "CA19-9 (U/ml)*".
@@ -181,7 +185,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding). "The author(s) declare that financial support was received for the research, authorship, and/or publication of this article. This work was supported by the National Key Research and Development Program of China (Grant no. 2022YFC2407003), Interdisciplinary Program of Shanghai Jiao Tong University (YG2022QN015). Liuzhou Science and Technology Program (No.2024YB0103B002)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
